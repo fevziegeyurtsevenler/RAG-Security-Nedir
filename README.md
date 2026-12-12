@@ -306,7 +306,6 @@ Serinin bir sonraki yazısında **AI Agent Security** — otonom yapay zeka ajan
 ### 🛡️ Kurumsal Hizmetler
 
 - 🎯 [AI Pentest & Red Teaming](https://altaysec.com.tr/pentest.html) · RAG pipeline pentest dahil
-- 🎓 [LLM Security Bootcamp](https://altaysec.com.tr/bootcamp.html)
 - 💼 [LinkedIn](https://www.linkedin.com/company/altaysec/) · info@altaysec.com.tr
 
 ---
